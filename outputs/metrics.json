@@ -1,0 +1,45 @@
+{
+  "cv_macro_f1": {
+    "Naive Bayes": 0.8073360217705504,
+    "Linear SVM": 0.8870225513630995,
+    "Logistic Regression": 0.8820130230237201
+  },
+  "best_cv_model": "Linear SVM",
+  "deployed_model": "Logistic Regression (TF-IDF 1-2 grams)",
+  "test_macro_f1": 0.894,
+  "test_roc_auc": 0.978,
+  "train_size": 15855,
+  "test_size": 3964,
+  "top_negative_terms": [
+    "disappointed",
+    "not",
+    "unflattering",
+    "cheap",
+    "poor",
+    "to love",
+    "huge",
+    "was",
+    "wanted to",
+    "going back"
+  ],
+  "top_positive_terms": [
+    "love",
+    "great",
+    "little",
+    "perfect",
+    "comfortable",
+    "beautiful",
+    "not too",
+    "nice",
+    "bit",
+    "soft"
+  ],
+  "department_negative_rate": {
+    "Trend": 0.297,
+    "Dresses": 0.208,
+    "Tops": 0.2,
+    "Jackets": 0.169,
+    "Intimate": 0.158,
+    "Bottoms": 0.153
+  }
+}
